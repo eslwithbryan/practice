@@ -1,0 +1,154 @@
+Words spoken in each recording. To use a real voice, record the same words and keep the same file names.
+
+michael/need-maria-lopez.mp3	Hi. I need to speak to Maria Lopez.
+michael/need-david-kim.mp3	Hi. I need to speak to David Kim.
+michael/need-linda-chen.mp3	Hi. I need to speak to Linda Chen.
+michael/need-robert-hill.mp3	Hi. I need to speak to Robert Hill.
+michael/need-anna-flores.mp3	Hi. I need to speak to Anna Flores.
+michael/need-james-park.mp3	Hi. I need to speak to James Park.
+michael/name-baker.mp3	Yes. This is Tom Baker.
+michael/spell-baker.mp3	B, A, K, E, R.
+michael/msg-baker-him-urgent.mp3	Yes. This is Tom Baker. Please ask him to call me. It's very important.
+michael/msg-baker-him-norush.mp3	Yes. This is Tom Baker. Please ask him to call me, but there's no rush.
+michael/msg-baker-her-urgent.mp3	Yes. This is Tom Baker. Please ask her to call me. It's very important.
+michael/msg-baker-her-norush.mp3	Yes. This is Tom Baker. Please ask her to call me, but there's no rush.
+michael/name-ortiz.mp3	Yes. This is Luis Ortiz.
+michael/spell-ortiz.mp3	O, R, T, I, Z.
+michael/msg-ortiz-him-urgent.mp3	Yes. This is Luis Ortiz. Please ask him to call me. It's very important.
+michael/msg-ortiz-him-norush.mp3	Yes. This is Luis Ortiz. Please ask him to call me, but there's no rush.
+michael/msg-ortiz-her-urgent.mp3	Yes. This is Luis Ortiz. Please ask her to call me. It's very important.
+michael/msg-ortiz-her-norush.mp3	Yes. This is Luis Ortiz. Please ask her to call me, but there's no rush.
+michael/name-patel.mp3	Yes. This is Sam Patel.
+michael/spell-patel.mp3	P, A, T, E, L.
+michael/msg-patel-him-urgent.mp3	Yes. This is Sam Patel. Please ask him to call me. It's very important.
+michael/msg-patel-him-norush.mp3	Yes. This is Sam Patel. Please ask him to call me, but there's no rush.
+michael/msg-patel-her-urgent.mp3	Yes. This is Sam Patel. Please ask her to call me. It's very important.
+michael/msg-patel-her-norush.mp3	Yes. This is Sam Patel. Please ask her to call me, but there's no rush.
+michael/correct.mp3	Yes, that's correct.
+michael/phone-6195550137.mp3	It's six one nine, five five five, zero one three seven.
+michael/again-6195550137.mp3	Yes. It's six one nine, five five five, zero one three seven.
+michael/phone-8585550164.mp3	It's eight five eight, five five five, zero one six four.
+michael/again-8585550164.mp3	Yes. It's eight five eight, five five five, zero one six four.
+michael/phone-7605550128.mp3	It's seven six zero, five five five, zero one two eight.
+michael/again-7605550128.mp3	Yes. It's seven six zero, five five five, zero one two eight.
+michael/phone-6195550195.mp3	It's six one nine, five five five, zero one nine five.
+michael/again-6195550195.mp3	Yes. It's six one nine, five five five, zero one nine five.
+michael/phone-8585550173.mp3	It's eight five eight, five five five, zero one seven three.
+michael/again-8585550173.mp3	Yes. It's eight five eight, five five five, zero one seven three.
+michael/phone-7605550146.mp3	It's seven six zero, five five five, zero one four six.
+michael/again-7605550146.mp3	Yes. It's seven six zero, five five five, zero one four six.
+michael/bye.mp3	Thank you. Goodbye.
+puck/need-maria-lopez.mp3	Hi. I need to speak to Maria Lopez.
+puck/need-david-kim.mp3	Hi. I need to speak to David Kim.
+puck/need-linda-chen.mp3	Hi. I need to speak to Linda Chen.
+puck/need-robert-hill.mp3	Hi. I need to speak to Robert Hill.
+puck/need-anna-flores.mp3	Hi. I need to speak to Anna Flores.
+puck/need-james-park.mp3	Hi. I need to speak to James Park.
+puck/name-khan.mp3	Yes. This is Omar Khan.
+puck/spell-khan.mp3	K, H, A, N.
+puck/msg-khan-him-urgent.mp3	Yes. This is Omar Khan. Please ask him to call me. It's very important.
+puck/msg-khan-him-norush.mp3	Yes. This is Omar Khan. Please ask him to call me, but there's no rush.
+puck/msg-khan-her-urgent.mp3	Yes. This is Omar Khan. Please ask her to call me. It's very important.
+puck/msg-khan-her-norush.mp3	Yes. This is Omar Khan. Please ask her to call me, but there's no rush.
+puck/name-clark.mp3	Yes. This is Ben Clark.
+puck/spell-clark.mp3	C, L, A, R, K.
+puck/msg-clark-him-urgent.mp3	Yes. This is Ben Clark. Please ask him to call me. It's very important.
+puck/msg-clark-him-norush.mp3	Yes. This is Ben Clark. Please ask him to call me, but there's no rush.
+puck/msg-clark-her-urgent.mp3	Yes. This is Ben Clark. Please ask her to call me. It's very important.
+puck/msg-clark-her-norush.mp3	Yes. This is Ben Clark. Please ask her to call me, but there's no rush.
+puck/name-tran.mp3	Yes. This is Minh Tran.
+puck/spell-tran.mp3	T, R, A, N.
+puck/msg-tran-him-urgent.mp3	Yes. This is Minh Tran. Please ask him to call me. It's very important.
+puck/msg-tran-him-norush.mp3	Yes. This is Minh Tran. Please ask him to call me, but there's no rush.
+puck/msg-tran-her-urgent.mp3	Yes. This is Minh Tran. Please ask her to call me. It's very important.
+puck/msg-tran-her-norush.mp3	Yes. This is Minh Tran. Please ask her to call me, but there's no rush.
+puck/correct.mp3	Yes, that's correct.
+puck/phone-6195550137.mp3	It's six one nine, five five five, zero one three seven.
+puck/again-6195550137.mp3	Yes. It's six one nine, five five five, zero one three seven.
+puck/phone-8585550164.mp3	It's eight five eight, five five five, zero one six four.
+puck/again-8585550164.mp3	Yes. It's eight five eight, five five five, zero one six four.
+puck/phone-7605550128.mp3	It's seven six zero, five five five, zero one two eight.
+puck/again-7605550128.mp3	Yes. It's seven six zero, five five five, zero one two eight.
+puck/phone-6195550195.mp3	It's six one nine, five five five, zero one nine five.
+puck/again-6195550195.mp3	Yes. It's six one nine, five five five, zero one nine five.
+puck/phone-8585550173.mp3	It's eight five eight, five five five, zero one seven three.
+puck/again-8585550173.mp3	Yes. It's eight five eight, five five five, zero one seven three.
+puck/phone-7605550146.mp3	It's seven six zero, five five five, zero one four six.
+puck/again-7605550146.mp3	Yes. It's seven six zero, five five five, zero one four six.
+puck/bye.mp3	Thank you. Goodbye.
+heart/need-maria-lopez.mp3	Hi. I need to speak to Maria Lopez.
+heart/need-david-kim.mp3	Hi. I need to speak to David Kim.
+heart/need-linda-chen.mp3	Hi. I need to speak to Linda Chen.
+heart/need-robert-hill.mp3	Hi. I need to speak to Robert Hill.
+heart/need-anna-flores.mp3	Hi. I need to speak to Anna Flores.
+heart/need-james-park.mp3	Hi. I need to speak to James Park.
+heart/name-soto.mp3	Yes. This is Rosa Soto.
+heart/spell-soto.mp3	S, O, T, O.
+heart/msg-soto-him-urgent.mp3	Yes. This is Rosa Soto. Please ask him to call me. It's very important.
+heart/msg-soto-him-norush.mp3	Yes. This is Rosa Soto. Please ask him to call me, but there's no rush.
+heart/msg-soto-her-urgent.mp3	Yes. This is Rosa Soto. Please ask her to call me. It's very important.
+heart/msg-soto-her-norush.mp3	Yes. This is Rosa Soto. Please ask her to call me, but there's no rush.
+heart/name-bell.mp3	Yes. This is Amy Bell.
+heart/spell-bell.mp3	B, E, L, L.
+heart/msg-bell-him-urgent.mp3	Yes. This is Amy Bell. Please ask him to call me. It's very important.
+heart/msg-bell-him-norush.mp3	Yes. This is Amy Bell. Please ask him to call me, but there's no rush.
+heart/msg-bell-her-urgent.mp3	Yes. This is Amy Bell. Please ask her to call me. It's very important.
+heart/msg-bell-her-norush.mp3	Yes. This is Amy Bell. Please ask her to call me, but there's no rush.
+heart/name-green.mp3	Yes. This is Kate Green.
+heart/spell-green.mp3	G, R, E, E, N.
+heart/msg-green-him-urgent.mp3	Yes. This is Kate Green. Please ask him to call me. It's very important.
+heart/msg-green-him-norush.mp3	Yes. This is Kate Green. Please ask him to call me, but there's no rush.
+heart/msg-green-her-urgent.mp3	Yes. This is Kate Green. Please ask her to call me. It's very important.
+heart/msg-green-her-norush.mp3	Yes. This is Kate Green. Please ask her to call me, but there's no rush.
+heart/correct.mp3	Yes, that's correct.
+heart/phone-6195550137.mp3	It's six one nine, five five five, zero one three seven.
+heart/again-6195550137.mp3	Yes. It's six one nine, five five five, zero one three seven.
+heart/phone-8585550164.mp3	It's eight five eight, five five five, zero one six four.
+heart/again-8585550164.mp3	Yes. It's eight five eight, five five five, zero one six four.
+heart/phone-7605550128.mp3	It's seven six zero, five five five, zero one two eight.
+heart/again-7605550128.mp3	Yes. It's seven six zero, five five five, zero one two eight.
+heart/phone-6195550195.mp3	It's six one nine, five five five, zero one nine five.
+heart/again-6195550195.mp3	Yes. It's six one nine, five five five, zero one nine five.
+heart/phone-8585550173.mp3	It's eight five eight, five five five, zero one seven three.
+heart/again-8585550173.mp3	Yes. It's eight five eight, five five five, zero one seven three.
+heart/phone-7605550146.mp3	It's seven six zero, five five five, zero one four six.
+heart/again-7605550146.mp3	Yes. It's seven six zero, five five five, zero one four six.
+heart/bye.mp3	Thank you. Goodbye.
+bella/need-maria-lopez.mp3	Hi. I need to speak to Maria Lopez.
+bella/need-david-kim.mp3	Hi. I need to speak to David Kim.
+bella/need-linda-chen.mp3	Hi. I need to speak to Linda Chen.
+bella/need-robert-hill.mp3	Hi. I need to speak to Robert Hill.
+bella/need-anna-flores.mp3	Hi. I need to speak to Anna Flores.
+bella/need-james-park.mp3	Hi. I need to speak to James Park.
+bella/name-young.mp3	Yes. This is Helen Young.
+bella/spell-young.mp3	Y, O, U, N, G.
+bella/msg-young-him-urgent.mp3	Yes. This is Helen Young. Please ask him to call me. It's very important.
+bella/msg-young-him-norush.mp3	Yes. This is Helen Young. Please ask him to call me, but there's no rush.
+bella/msg-young-her-urgent.mp3	Yes. This is Helen Young. Please ask her to call me. It's very important.
+bella/msg-young-her-norush.mp3	Yes. This is Helen Young. Please ask her to call me, but there's no rush.
+bella/name-nelson.mp3	Yes. This is Mary Nelson.
+bella/spell-nelson.mp3	N, E, L, S, O, N.
+bella/msg-nelson-him-urgent.mp3	Yes. This is Mary Nelson. Please ask him to call me. It's very important.
+bella/msg-nelson-him-norush.mp3	Yes. This is Mary Nelson. Please ask him to call me, but there's no rush.
+bella/msg-nelson-her-urgent.mp3	Yes. This is Mary Nelson. Please ask her to call me. It's very important.
+bella/msg-nelson-her-norush.mp3	Yes. This is Mary Nelson. Please ask her to call me, but there's no rush.
+bella/name-hassan.mp3	Yes. This is Fatima Hassan.
+bella/spell-hassan.mp3	H, A, S, S, A, N.
+bella/msg-hassan-him-urgent.mp3	Yes. This is Fatima Hassan. Please ask him to call me. It's very important.
+bella/msg-hassan-him-norush.mp3	Yes. This is Fatima Hassan. Please ask him to call me, but there's no rush.
+bella/msg-hassan-her-urgent.mp3	Yes. This is Fatima Hassan. Please ask her to call me. It's very important.
+bella/msg-hassan-her-norush.mp3	Yes. This is Fatima Hassan. Please ask her to call me, but there's no rush.
+bella/correct.mp3	Yes, that's correct.
+bella/phone-6195550137.mp3	It's six one nine, five five five, zero one three seven.
+bella/again-6195550137.mp3	Yes. It's six one nine, five five five, zero one three seven.
+bella/phone-8585550164.mp3	It's eight five eight, five five five, zero one six four.
+bella/again-8585550164.mp3	Yes. It's eight five eight, five five five, zero one six four.
+bella/phone-7605550128.mp3	It's seven six zero, five five five, zero one two eight.
+bella/again-7605550128.mp3	Yes. It's seven six zero, five five five, zero one two eight.
+bella/phone-6195550195.mp3	It's six one nine, five five five, zero one nine five.
+bella/again-6195550195.mp3	Yes. It's six one nine, five five five, zero one nine five.
+bella/phone-8585550173.mp3	It's eight five eight, five five five, zero one seven three.
+bella/again-8585550173.mp3	Yes. It's eight five eight, five five five, zero one seven three.
+bella/phone-7605550146.mp3	It's seven six zero, five five five, zero one four six.
+bella/again-7605550146.mp3	Yes. It's seven six zero, five five five, zero one four six.
+bella/bye.mp3	Thank you. Goodbye.
