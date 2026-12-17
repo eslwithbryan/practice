@@ -18,7 +18,7 @@ Nothing is collected. Recordings and typed answers stay on the student's device 
 
 ## Put it on GitHub Pages
 
-The files are in the `eslwithbryan/practice` repository, next to `call-the-doctor.html`. The pages are at `https://eslwithbryan.github.io/practice/52-bl-practice.html` and ``52-bh-practice.html``.
+The files are in the `eslwithbryan/practice` repository, next to `call-the-doctor.html`. The pages are at `https://eslwithbryan.github.io/practice/52-bl-practice.html` and `https://eslwithbryan.github.io/practice/52-bh-practice.html`.
 
 If the `audio52` folder is missing, the page still works. The phone's own computer voice reads the caller's lines.
 
