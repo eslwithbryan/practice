@@ -8,21 +8,15 @@ Everything is in one file: `call-the-doctor.html`. It has no login and collects 
 
 1. Create a public repository, for example `practice`.
 2. Upload `call-the-doctor.html`.
-3. Create a folder named `audio` and upload the six clips listed below.
+3. Upload the `audio` folder.
 4. Open Settings > Pages, choose the `main` branch, and save.
 5. After a few minutes the page is at `https://eslwithbryan.github.io/practice/call-the-doctor.html`.
 
-## Audio clips
+## Audio
 
-Save each clip from its old address and upload it to the `audio` folder with the new name. Until you do, the page plays the clips from the old addresses. If neither copy loads, the phone's own voice reads the line.
+The `audio` folder has one folder per receptionist voice (`ryan`, `sam`, `lessac`, `maya`). Each holds 35 computer-generated recordings: five fixed lines (`hello`, `problem`, `spell`, `phone`, `bye`) and one appointment line for every day and time (`monday-900.mp3`, `friday-345.mp3`, and so on). If a recording is missing, the device's own voice reads the line.
 
-| New file name | Old address |
-|---|---|
-| `appointment1-1.mp3` | https://s3.amazonaws.com/lingt-media/audio/tch_ah4gq9olul.mp3 |
-| `appointment1-2.mp3` | https://s3.amazonaws.com/lingt-media/audio/tch_phr6gz60jr.mp3 |
-| `appointment1-3.mp3` | https://s3.amazonaws.com/lingt-media/audio/tch_qnwggz7bd1.mp3 |
-| `appointment1-4.mp3` | https://s3.amazonaws.com/lingt-media/audio/tch_08f10m8z9mg.mp3 |
-| `appointment1-6.mp3` | https://s3.amazonaws.com/lingt-media/audio/tch_35mzjy3kbh.mp3 |
+To add a voice of your own, record the same 35 file names into a new folder inside `audio` and add a line to `RECEPTIONISTS` near the top of `call-the-doctor.html`.
 
 ## Pictures
 
@@ -41,24 +35,16 @@ Small copies of the pictures are built into the file, so it works on its own. Th
 | `phone.jpg` | "Say a phone number" | https://www.canva.com/M/MAHd-cvO6ys |
 | `calendar.jpg` | "Say the day and time" | https://www.canva.com/M/MAHd-R9MA-8 |
 | `bye.jpg` | "Say goodbye" | https://www.canva.com/M/MAHd-fK0ZEI |
-| `office.jpg` | Receptionist photo in the call bar | https://www.canva.com/M/MAHd-WI6t7c |
+| `office1.jpg` | Receptionist (voice: ryan) | https://www.canva.com/M/MAHd-WI6t7c |
+| `office2.jpg` | Receptionist (voice: sam) | https://www.canva.com/M/MAHd-6LrSoI |
+| `office3.jpg` | Receptionist (voice: lessac) | https://www.canva.com/M/MAHd-cgb9Io |
+| `office4.jpg` | Receptionist (voice: maya) | https://www.canva.com/M/MAHd-9bOulc |
 
 The originals are large (about 2300 pixels wide). If you can, resize them to about 1000 pixels wide before uploading so they load quickly on phones.
 
 ## Random calls
 
-Each new call picks one of six problems (stomach, head, back, sore throat, fever, cold) and a random day and time. The final screen shows the appointment so students can check what they heard.
-
-The appointment line changes every call, so the computer voice says it. To use your own voice, record several versions and list them under `RECORDED_APPOINTMENTS` near the top of the file. Your original recording of that line is still at https://s3.amazonaws.com/lingt-media/audio/tch_ydxl0fpualk.mp3.
-
-## Check the script before students use it
-
-The words and pictures for each line were written without hearing the clips. Open the file in a text editor, find "EDIT THIS PART", and for each of the six lines:
-
-- make `says` match the recording word for word
-- make sure `cue`, `model`, and `pic` fit what the office asks
-
-When every `says` line is correct, change `SHOW_OFFICE_WORDS` to `true`. Help will then show the office's words as well as the example answer.
+Each new call picks one of four receptionists, one of six problems (stomach, head, back, sore throat, fever, cold), and a random day and time. The final screen shows the appointment so students can check what they heard.
 
 ## Add it to Canvas
 
